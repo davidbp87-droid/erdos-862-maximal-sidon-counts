@@ -13,5 +13,8 @@ This is a finite partial advance only; it does not solve Erdős
 Problem #862 and no prize eligibility is claimed.
 
 Repository: https://github.com/davidbp87-droid/erdos-862-maximal-sidon-counts
-(not yet created at packaging time: GitHub anti-burst limit hit on a
-sibling package; publish when allowed, do not retry in a burst.)
+
+Correction (2026-12-27): OEIS A325879's b-file (Fausto Cariboni)
+runs to n=100 and agrees term by term with this table (checked
+directly); the values are known, not an extension beyond N=45 as
+an earlier version wrongly stated. That claim is withdrawn.

@@ -1,11 +1,18 @@
-# Erdős Problem #862: exact number of maximal Sidon subsets, N ≤ 64
+# Erdős Problem #862: number of maximal Sidon subsets, N ≤ 64 (confirmation of OEIS A325879)
 
 ## Claim (finite partial advance; not a solution of #862, no prize claim)
 
 A1(N) = number of inclusion-maximal Sidon subsets of {1,…,N} (Sidon:
 all pairwise sums a+b, a ≤ b, distinct; maximal: no element of
-{1,…,N} can be added). OEIS A325879 tabulates A1(N) for N ≤ 45.
-Exact extension computed here for N = 46..64 (`data.csv`):
+{1,…,N} can be added). Correction (2026-12-27, after the Erdős
+Problem a Day review vz66sz): OEIS A325879's b-file
+(https://oeis.org/A325879/b325879.txt, by Fausto Cariboni;
+downloaded and checked term by term on 2026-12-27) already runs
+to n=100, so the values below are known, not new. An earlier
+version wrongly stated A325879 ends at N=45 and presented
+N=46..64 as an exact extension; that claim is withdrawn. The
+computed values for N = 46..64 (`data.csv`), agreeing with the
+b-file, are:
 
 931034, 1128980, 1357932, 1619326, 1922978, 2272432, 2688010, 3180592, 3778828, 4500730, 5388588, 6470228, 7799756, 9399624, 11329364, 13618274, 16325024, 19466356, 23118248
 
@@ -22,8 +29,10 @@ proves no asymptotic statement. The enumeration was stopped at N = 64
 - Erdős Problem a Day lists #862 as "Solved (Lean)" (database updated
   2026-01-21), no reader submission shown when checked 2026-12-26;
   December 2026 Palomar/Lean formalizations of the lower bound exist.
-- OEIS A325879 (maximal, distinct differences) ends at N = 45 with
-  758518, reproduced exactly by our code. Not to be confused with
+- OEIS A325879 (maximal, distinct differences) has a b-file to
+  n=100 (Fausto Cariboni); its value at N=45 is 758518, reproduced
+  exactly by our code, as are all values to N=64. Not to be
+  confused with
   A382395 (maximum-sized Sidon subsets, to N = 60), A143823 (all Sidon
   subsets), or A325878 (weak maximal variant, b-file to 60).
 
@@ -32,10 +41,10 @@ proves no asymptotic statement. The enumeration was stopped at N = 64
 Checked before computing: OEIS A325879/A382395/A143823 (incl. b-files
 and Links)/A325878; erdosproblems.com/862; erdosproblemaday.com/
 problem/862; Zenodo/DataCite and web search for Erdős 862 December 2026
-claims; after computing, web search for the new terms 931034, 1128980
-(no matching table located). No earlier A1(N) values for N ≥ 46 were
-located in those sources. Absence of a located source is not proof
-none exists; no priority claim is made.
+claims; after computing, web search for the terms 931034, 1128980
+(no matching table located). That search missed the A325879
+b-file to n=100 (see correction above); no priority claim is made
+and the values are a confirmation of known terms.
 
 ## Method and exactness
 
